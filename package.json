@@ -1,0 +1,21 @@
+{
+  "name": "ministerio-da-digitalizacao",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Ministério da Digitalização — transforme PDFs escaneados em texto perfeito, de graça.",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint"
+  },
+  "dependencies": {
+    "next": "14.2.35",
+    "react": "18.3.1",
+    "react-dom": "18.3.1",
+    "pdfjs-dist": "3.11.174",
+    "@napi-rs/canvas": "0.1.53",
+    "tesseract.js": "5.1.0",
+    "pdf-lib": "1.17.1"
+  }
+}
